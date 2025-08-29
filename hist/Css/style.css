@@ -1,0 +1,35 @@
+body{
+    background-color: #f1f0e8;
+}
+
+h1{
+    text-align: center;
+}
+
+.descricao{
+    width: 80%;
+    margin: auto;
+    text-align: justify;
+    text-indent: 50px;
+    margin-top: 40px;
+    margin-bottom: 50px;
+}
+
+#cards{
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+#card{
+    background-color: #e5e1da;
+}
+
+#card:hover{
+    transform: scale(1.1);
+    transition: 1.5s;
+}
+
+a{
+    text-decoration: none;
+    color: black;
+}
